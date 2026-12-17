@@ -1,0 +1,30 @@
+{
+  "aimbot": {
+    "enabled": true,
+    "showFov": true,
+    "fov": 120.0,
+    "smooth": 6.0,
+    "bone": 0,
+    "teamCheck": true,
+    "knockCheck": true,
+    "aimLock": false,
+    "key": 2
+  },
+  "esp": {
+    "enabled": true,
+    "box": true,
+    "line": true,
+    "name": true,
+    "health": true,
+    "distance": true,
+    "maxDistance": 250.0
+  },
+  "misc": {
+    "noRecoil": false,
+    "crosshair": true,
+    "watermark": true,
+    "vsyncOverlay": true
+  },
+  "menuKey": 45,
+  "panicKey": 35
+}
